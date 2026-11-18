@@ -6,5 +6,6 @@
   services.libinput.enable = true;
   virtualisation.virtualbox.host.enable = true;
   users.extraGroups.vboxusers.members = [ "harry" ];
+  virtualisation.docker.enable = true;
 
 }

@@ -160,11 +160,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1793101455,
-        "narHash": "sha256-zvjJzm9+9JoTp/9gCm+oaEu6dyuO8BbwCHTklKgyFP0=",
+        "lastModified": 1794888707,
+        "narHash": "sha256-Wpg8gqRvLW8Tf79t7SivY/WgEGlLAtxs1MsgCWIcXa8=",
         "owner": "crmne",
         "repo": "spotifast",
-        "rev": "4afff8ce9aab77ef90e4cdf2069fb9d5b93758ad",
+        "rev": "de570710429f210c0805e28ead661334704ed3ac",
         "type": "github"
       },
       "original": {
