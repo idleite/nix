@@ -35,6 +35,7 @@
       "{85860b32-02a8-431a-b2b1-40fbd64c9c69}" = "github-file-icons";
       "uBlock0@raymondhill.net" = "ublock-origin";
       "{446900e4-71c2-419f-a6a7-df9c091e268b}" = "bitwarden-password-manager";
+      "auto-reject-cookies@example.com" = "auto-reject-cookies";
     };
 
     # Per-extension config via browser.storage.managed, for extensions that
