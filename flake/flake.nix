@@ -74,6 +74,7 @@
         ../system-packages.nix
         ../game-packages.nix
         ../audio-packages.nix
+	../ssh-exitnode.nix
         inputs.home-manager.nixosModules.home-manager {
           home-manager.extraSpecialArgs = { inherit inputs; };
           home-manager.useGlobalPkgs = true;
