@@ -67,7 +67,7 @@
   users.users."harry" = {
     isNormalUser = true;
     description = "Harry Esses";
-    extraGroups = [ "networkmanager" "wheel" "audio" "tss" "tpm_uhid"];
+    extraGroups = [ "networkmanager" "dialout" "wheel" "audio" "tss" "tpm_uhid"];
     packages = with pkgs; [
     #  thunderbird
     ];
