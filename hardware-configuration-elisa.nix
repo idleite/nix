@@ -13,15 +13,26 @@
   boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
 
-  fileSystems."/" =
-    { device = "/dev/disk/by-uuid/ba4b50d5-9c3f-47c4-9f5f-0401d5e6691e";
-      fsType = "ext4";
-    };
-
-  fileSystems."/home" =
-    { device = "/dev/disk/by-uuid/bfef6f59-5f1d-4252-b416-859838d7f51e";
-      fsType = "ext4";
-    };
+  fileSystems."/" = {
+    device = "/dev/disk/by-label/Root";
+    neededForBoot = true;
+    fsType = "ext4";
+  };
+  fileSystems."/nix" = {
+    device = "/dev/disk/by-label/Nix";
+    fsType = "ext4";
+    neededForBoot = true;
+  };
+  fileSystems."/home" = { 
+    device = "/dev/disk/by-label/Home";
+    neededForBoot = true;
+    fsType = "ext4";
+  };
+  fileSystems."/mnt/archive" = { 
+    device = "/dev/disk/by-label/Archive";
+    neededForBoot = false;
+    fsType = "ext4";
+  };
 
   swapDevices = [ ];
 
