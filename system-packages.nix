@@ -12,7 +12,7 @@
     pkgs.tpm-fido
     pkgs.pinentry-qt
     inputs.spotifast.packages."${pkgs.stdenv.hostPlatform.system}".default
-
+    pkgs.vlc
     ];
 
 }
